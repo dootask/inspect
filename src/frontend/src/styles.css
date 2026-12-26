@@ -23,7 +23,7 @@
   --canvas: #f2f3f5;
   --block: #ffffff;
   --block-2: #f7f8fa;
-  --block-hover: #f0f1f4;
+  --block-hover: #f7f8fa;
   --segment: #ffffff;
   --surface: #ffffff;
   --overlay: #ffffff;
@@ -467,6 +467,10 @@
     transform: translateX(16px);
   }
 
+  .ins-card-hover {
+    transition: box-shadow 180ms ease;
+  }
+
   @media (hover: hover) {
     .ins-input:hover:not(:focus),
     .ins-textarea:hover:not(:focus) {
@@ -480,6 +484,16 @@
     }
     .ins-hover-block:hover {
       background-color: var(--block-hover);
+    }
+    .ins-card-hover:hover {
+      box-shadow:
+        0 4px 14px rgba(15, 23, 42, 0.06),
+        inset 0 0 0 1px rgba(132, 197, 106, 0.35);
+    }
+    .dark .ins-card-hover:hover {
+      box-shadow:
+        0 6px 18px rgba(0, 0, 0, 0.36),
+        inset 0 0 0 1px rgba(132, 197, 106, 0.45);
     }
   }
 }

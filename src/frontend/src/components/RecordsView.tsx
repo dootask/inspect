@@ -80,12 +80,12 @@ export function RecordsView({ refreshKey }: { refreshKey: number }) {
             return (
               <div
                 key={rec.id}
-                className="overflow-hidden rounded-2xl bg-[var(--block)] transition"
+                className="overflow-hidden rounded-2xl bg-[var(--block)] ins-card-hover"
               >
                 <button
                   type="button"
                   onClick={() => setExpandedId(expanded ? null : rec.id)}
-                  className="flex w-full items-center justify-between gap-3 px-4 py-3.5 text-left ins-hover-block"
+                  className="flex w-full items-center justify-between gap-3 px-4 py-3.5 text-left"
                 >
                   <div className="min-w-0 flex-1 space-y-1">
                     <div className="flex flex-wrap items-center gap-2">

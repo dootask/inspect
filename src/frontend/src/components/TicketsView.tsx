@@ -87,7 +87,7 @@ export function TicketsView({
               key={tk.id}
               type="button"
               onClick={() => onSelectTicket(tk)}
-              className="flex w-full items-center justify-between gap-4 rounded-2xl bg-[var(--block)] px-4 py-3.5 text-left transition ins-hover-block"
+              className="flex w-full items-center justify-between gap-4 rounded-2xl bg-[var(--block)] px-4 py-3.5 text-left ins-card-hover"
             >
               <div className="min-w-0 flex-1 space-y-1.5">
                 <div className="flex flex-wrap items-center gap-2">

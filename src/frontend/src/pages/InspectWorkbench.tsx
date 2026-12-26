@@ -494,7 +494,7 @@ export function InspectWorkbench() {
             <button
               type="button"
               onClick={() => setStatusFilter('all')}
-              className={`rounded-2xl bg-[var(--block)] p-3.5 text-left transition ins-hover-block ${
+              className={`rounded-2xl bg-[var(--block)] p-3.5 text-left transition ins-card-hover ${
                 statusFilter === 'all'
                   ? 'ring-1 ring-inset ring-[var(--brand)]'
                   : ''
@@ -517,7 +517,7 @@ export function InspectWorkbench() {
             <button
               type="button"
               onClick={() => setStatusFilter('normal')}
-              className={`rounded-2xl bg-[var(--block)] p-3.5 text-left transition ins-hover-block ${
+              className={`rounded-2xl bg-[var(--block)] p-3.5 text-left transition ins-card-hover ${
                 statusFilter === 'normal'
                   ? 'ring-1 ring-inset ring-[var(--brand)]'
                   : ''
@@ -544,7 +544,7 @@ export function InspectWorkbench() {
                   prev === 'overdue' ? 'all' : 'overdue',
                 )
               }
-              className={`rounded-2xl bg-[var(--block)] p-3.5 text-left transition ins-hover-block ${
+              className={`rounded-2xl bg-[var(--block)] p-3.5 text-left transition ins-card-hover ${
                 statusFilter === 'overdue'
                   ? 'ring-1 ring-inset ring-[var(--danger)]'
                   : ''
@@ -579,7 +579,7 @@ export function InspectWorkbench() {
             <button
               type="button"
               onClick={() => setTab('tickets')}
-              className="rounded-2xl bg-[var(--block)] p-3.5 text-left transition ins-hover-block"
+              className="rounded-2xl bg-[var(--block)] p-3.5 text-left transition ins-card-hover"
             >
               <div className="flex items-center justify-between text-xs text-[var(--text-2)]">
                 <span className="truncate">{t('kpiOpenTickets')}</span>
@@ -791,7 +791,7 @@ export function InspectWorkbench() {
                   <div
                     key={pt.id}
                     onClick={() => setDetailPointId(pt.id)}
-                    className={`flex cursor-pointer flex-col justify-between gap-3 rounded-2xl bg-[var(--block)] px-4 py-3.5 transition ins-hover-block md:flex-row md:items-center ${
+                    className={`flex cursor-pointer flex-col justify-between gap-3 rounded-2xl bg-[var(--block)] px-4 py-3.5 transition ins-card-hover md:flex-row md:items-center ${
                       pt.isOverdue
                         ? 'ring-1 ring-inset ring-[var(--danger)]/40'
                         : ''
