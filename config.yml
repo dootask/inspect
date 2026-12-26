@@ -1,0 +1,18 @@
+name:
+  en: Inspect
+  zh: 二维码扫码巡检与维保
+description:
+  en: Enterprise QR-code equipment & facility inspection and maintenance hub with one-item-one-code A4 sticker printing, custom checklists with numeric range auto-anomaly detection, 3-second mobile QR check-in with Canvas watermarked photos, abnormal rectification & review closure, DooTask task dispatch, missed-inspection alerts, and dual-sheet Excel export.
+  zh: 企业级二维码扫码巡检与维保中心（类草料二维码），支持一物一码建档与批量 A4 贴纸打印、4 类题型检查表与数值超限自动判异、手机 3 秒免登扫码打卡与 Canvas 真实水印留证、异常自动派单与整改复检销项闭环、后台漏检预警及双表 Excel 导出。
+author: kuaifan
+website: https://www.dootask.com/
+github: https://github.com/dootask/inspect
+tags:
+  - 巡检
+  - 维保
+  - 二维码
+  - 设备管理
+  - inspect
+categories:
+  - productivity
+  - automation
