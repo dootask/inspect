@@ -100,17 +100,16 @@ export function PrintLabelsPage() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2.5">
-            <div className="w-36">
-              <AppSelect
-                variant="pill"
-                value={perPage}
-                onValueChange={(v) => setPerPage(v === '9' ? '9' : '6')}
-                options={[
-                  { value: '6', label: '每页 6 贴（2×3 大贴）' },
-                  { value: '9', label: '每页 9 贴（3×3 标准）' },
-                ]}
-              />
-            </div>
+            <AppSelect
+              variant="pill"
+              value={perPage}
+              onValueChange={(v) => setPerPage(v === '9' ? '9' : '6')}
+              className="max-w-[180px]"
+              options={[
+                { value: '6', label: '每页 6 贴（2×3 大贴）' },
+                { value: '9', label: '每页 9 贴（3×3 标准）' },
+              ]}
+            />
 
             <label className="inline-flex h-10 md:h-8 cursor-pointer items-center gap-1.5 rounded-full bg-[var(--fill)] px-3 text-xs text-[var(--text)]">
               <input

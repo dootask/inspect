@@ -734,45 +734,42 @@ export function InspectWorkbench() {
               />
             </div>
 
-            <div className="w-36 shrink-0">
-              <AppSelect
-                variant="pill"
-                value={areaFilter}
-                onValueChange={setAreaFilter}
-                options={[
-                  { value: 'all', label: t('filterAllAreas') },
-                  ...areas.map((a) => ({ value: a, label: a })),
-                ]}
-              />
-            </div>
+            <AppSelect
+              variant="pill"
+              value={areaFilter}
+              onValueChange={setAreaFilter}
+              className="max-w-[180px]"
+              options={[
+                { value: 'all', label: t('filterAllAreas') },
+                ...areas.map((a) => ({ value: a, label: a })),
+              ]}
+            />
 
-            <div className="w-32 shrink-0">
-              <AppSelect
-                variant="pill"
-                value={statusFilter}
-                onValueChange={setStatusFilter}
-                options={[
-                  { value: 'all', label: t('filterAllStatus') },
-                  { value: 'overdue', label: t('statusOverdue') },
-                  { value: 'abnormal', label: t('statusAbnormal') },
-                  { value: 'normal', label: t('statusNormal') },
-                ]}
-              />
-            </div>
+            <AppSelect
+              variant="pill"
+              value={statusFilter}
+              onValueChange={setStatusFilter}
+              className="max-w-[180px]"
+              options={[
+                { value: 'all', label: t('filterAllStatus') },
+                { value: 'overdue', label: t('statusOverdue') },
+                { value: 'abnormal', label: t('statusAbnormal') },
+                { value: 'normal', label: t('statusNormal') },
+              ]}
+            />
 
-            <div className="w-32 shrink-0">
-              <AppSelect
-                variant="pill"
-                value={freqFilter}
-                onValueChange={setFreqFilter}
-                options={[
-                  { value: 'all', label: t('filterAllFreq') },
-                  { value: 'daily', label: t('freq_daily') },
-                  { value: 'weekly', label: t('freq_weekly') },
-                  { value: 'monthly', label: t('freq_monthly') },
-                ]}
-              />
-            </div>
+            <AppSelect
+              variant="pill"
+              value={freqFilter}
+              onValueChange={setFreqFilter}
+              className="max-w-[180px]"
+              options={[
+                { value: 'all', label: t('filterAllFreq') },
+                { value: 'daily', label: t('freq_daily') },
+                { value: 'weekly', label: t('freq_weekly') },
+                { value: 'monthly', label: t('freq_monthly') },
+              ]}
+            />
           </div>
 
           {/* 点位列表（静默 SWR 刷新无闪烁） */}

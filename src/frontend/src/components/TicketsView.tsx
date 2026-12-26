@@ -55,21 +55,20 @@ export function TicketsView({
             placeholder={t('searchTicketsPlaceholder')}
           />
         </div>
-        <div className="w-36 shrink-0">
-          <AppSelect
-            variant="pill"
-            value={statusFilter}
-            onValueChange={setStatusFilter}
-            options={[
-              { value: 'all', label: t('filterAllStatus') },
-              { value: 'open', label: '全部未销项' },
-              { value: 'pending', label: t('ticket_pending') },
-              { value: 'in_progress', label: t('ticket_in_progress') },
-              { value: 'pending_review', label: t('ticket_pending_review') },
-              { value: 'closed', label: t('ticket_closed') },
-            ]}
-          />
-        </div>
+        <AppSelect
+          variant="pill"
+          value={statusFilter}
+          onValueChange={setStatusFilter}
+          className="max-w-[180px]"
+          options={[
+            { value: 'all', label: t('filterAllStatus') },
+            { value: 'open', label: '全部未销项' },
+            { value: 'pending', label: t('ticket_pending') },
+            { value: 'in_progress', label: t('ticket_in_progress') },
+            { value: 'pending_review', label: t('ticket_pending_review') },
+            { value: 'closed', label: t('ticket_closed') },
+          ]}
+        />
       </div>
 
       {!hasLoaded ? (

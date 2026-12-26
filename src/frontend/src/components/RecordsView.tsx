@@ -50,18 +50,17 @@ export function RecordsView({ refreshKey }: { refreshKey: number }) {
             placeholder={t('searchRecordsPlaceholder')}
           />
         </div>
-        <div className="w-36 shrink-0">
-          <AppSelect
-            variant="pill"
-            value={resultFilter}
-            onValueChange={setResultFilter}
-            options={[
-              { value: 'all', label: t('filterAllStatus') },
-              { value: 'normal', label: t('statusNormal') },
-              { value: 'abnormal', label: t('statusAbnormal') },
-            ]}
-          />
-        </div>
+        <AppSelect
+          variant="pill"
+          value={resultFilter}
+          onValueChange={setResultFilter}
+          className="max-w-[180px]"
+          options={[
+            { value: 'all', label: t('filterAllStatus') },
+            { value: 'normal', label: t('statusNormal') },
+            { value: 'abnormal', label: t('statusAbnormal') },
+          ]}
+        />
       </div>
 
       {/* 列表（静默 SWR 刷新无骨架屏闪烁） */}
