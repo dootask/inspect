@@ -1,5 +1,3 @@
-# Changelog
-
 ## 0.1.0
 
 - Initial release of **Inspect** (QR Code Equipment & Facility Inspection & Maintenance) for DooTask v2.
