@@ -1,16 +1,38 @@
-# Inspect — DooTask QR Code Equipment Inspection & Maintenance
+# QR Inspection & Maintenance
 
-Enterprise QR-code equipment and facility inspection plugin for DooTask v2 (Caoliao QR alternative), powered by a 100% MoonBit 1.0 Native single-binary backend + SQLite WAL + React 19 Vite Tailwind v4 SPA.
+Attach QR labels to equipment or sites so field staff can scan, complete checklists with photos, and trigger repair tickets automatically.
+
+<!-- github-only-start -->
+![QR Inspection & Maintenance Preview](docs/preview.png)
+<!-- github-only-end -->
 
 ## Key Features
 
-- **One-Item-One-Code Registry & A4 Sticker Printing**: Manage equipment & facility inspection points by area, category, owner, checklist template, and frequency (`daily` / `weekly` / `monthly`), with cryptographic scan tokens, optional anti-spoof verification codes, anti-duplicate check-in cooldowns, high-DPI QR PNG download, and batch A4 QR sticker printing (6 or 9 stickers/page).
-- **Custom Checklist Templates & Auto-Anomaly Detection**: Build reusable checklists with 4 field types — Normal/Abnormal toggle, Numeric Range (auto-flags out-of-range readings and compares delta vs last check-in), Checkbox confirmation, and Text note — plus mandatory on-site photo on abnormal and `capture="environment"` live camera enforcement.
-- **3-Second Mobile QR Check-in & Real Canvas Photo Watermarking**: Scan `/apps/inspect/scan/:code` inside DooTask or from external mobile browsers (strict privacy isolation), tap **Mark All Normal**, and automatically burn point name, asset code, timestamp, and inspector watermark onto uploaded photos before server-side strict JPG/PNG/WebP validation.
-- **Abnormal Rectification Closure & Overdue Alerts**: Auto-generate abnormal tickets (`pending -> in_progress -> pending_review -> closed`), compare issue vs rectification photos side by side, dispatch DooTask maintenance tasks with one click, notify owners & DooTask alert groups, run periodic missed-inspection scans (`@plugin_kit.run_periodic`), sync real-time menu badges, and export dual-sheet `.xlsx` ledgers.
+- **Asset Points & Printable QR Labels**: Register inspection points and batch-print ready-to-stick A4 QR labels.
+- **Mobile Scan & Photo Proof**: Scan QR codes on site to open tailored checklists and attach photo evidence.
+- **Scheduled Plans & Overdue Alerts**: Set daily, weekly, or monthly inspection cycles with automatic overdue reminders.
+- **Defect Tickets & Resolution Flow**: Escalate failed checks straight into repair tickets and linked DooTask tasks.
+- **Compliance Logs & Excel Export**: Keep complete inspection and repair histories ready for audits and exports.
 
-## Verification Commands
+## Ideal For
 
-- Backend unit tests: `cd src/backend && moon test --target native`
-- Frontend check & build: `cd src/frontend && npx tsc --noEmit && pnpm build`
-- Docker image build: `docker build -t dootask/inspect:0.1.0 -f src/Dockerfile src`
+- Facilities & Admin: fire safety checks, HVAC/power room rounds, and office inspections
+- Manufacturing & Labs: routine machine checks and preventive maintenance
+- Retail & Warehousing: store opening/closing checklists and safety audits
+
+## Quick Start
+
+1. Add equipment or location points, link checklists, and batch-print QR labels.
+2. Inspectors scan labels on site to complete checklists and upload photos.
+3. Failed items automatically open repair tickets tracked through verified resolution.
+
+<!-- github-only-start -->
+---
+
+## About DooTask
+
+This plugin is built for **[DooTask](https://github.com/kuaifan/dootask)**, an open-source project collaboration and team messaging platform. Install it with one click from the DooTask App Store.
+
+- Main Repository: [https://github.com/kuaifan/dootask](https://github.com/kuaifan/dootask)
+- Website: [https://www.dootask.com](https://www.dootask.com)
+<!-- github-only-end -->
