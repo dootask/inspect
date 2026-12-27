@@ -3,7 +3,10 @@
 为每台设备或巡检点位贴上专属二维码，巡检人员手机扫码即可按清单打卡留照，发现隐患一键发起整改工单并闭环验收。
 
 <!-- github-only-start -->
-![二维码扫码巡检与维保界面预览](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="二维码扫码巡检与维保界面预览" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## 核心功能

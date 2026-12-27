@@ -3,7 +3,10 @@
 Attach QR labels to equipment or sites so field staff can scan, complete checklists with photos, and trigger repair tickets automatically.
 
 <!-- github-only-start -->
-![QR Inspection & Maintenance Preview](docs/preview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview_dark.png">
+  <img alt="QR Inspection & Maintenance Preview" src="docs/preview.png">
+</picture>
 <!-- github-only-end -->
 
 ## Key Features
