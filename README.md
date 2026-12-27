@@ -1,6 +1,6 @@
 # QR Inspection & Maintenance
 
-Attach QR labels to equipment or sites so field staff can scan, complete checklists with photos, and trigger repair tickets automatically.
+Paper checklists get filled out at desks, and broken gear gets forgotten in chat threads. Print a unique QR sticker for every machine or site point so field staff scan on their phone, snap watermarked proof on the spot, and trigger repair tickets the moment something fails.
 
 <!-- github-only-start -->
 <picture>
@@ -11,23 +11,24 @@ Attach QR labels to equipment or sites so field staff can scan, complete checkli
 
 ## Key Features
 
-- **Asset Points & Printable QR Labels**: Register inspection points and batch-print ready-to-stick A4 QR labels.
-- **Mobile Scan & Photo Proof**: Scan QR codes on site to open tailored checklists and attach photo evidence.
-- **Scheduled Plans & Overdue Alerts**: Set daily, weekly, or monthly inspection cycles with automatic overdue reminders.
-- **Defect Tickets & Resolution Flow**: Escalate failed checks straight into repair tickets and linked DooTask tasks.
-- **Compliance Logs & Excel Export**: Keep complete inspection and repair histories ready for audits and exports.
+- **Per-Asset QR Codes & A4 Label Sheets**: Register equipment and site locations, then select items to print ready-to-cut A4 sheets (6 or 9 stickers per page).
+- **Login-Free Scanning with Privacy Boundaries**: External contractors and field staff can scan via mobile browser or WeChat without a DooTask account. The public scan page only shows the checklist—never internal assignees, alert groups, or past tickets.
+- **Anti-Cheating Guardrails**: Enable 6-digit verification codes, duplicate-scan cooldowns, and camera-only capture so inspectors cannot upload old gallery photos. Every photo is automatically stamped in the corner with the asset name, ID, timestamp, and inspector name.
+- **Smart Checklists & Reading Deltas**: Mix pass/fail items, numeric ranges, checkboxes, and notes. Numeric readings flag out-of-range values automatically and show the change since the last check; clean rounds finish in seconds with "Mark All Normal."
+- **Instant Defect Tickets & Side-by-Side Verification**: Any failed check or out-of-range reading opens an issue and alerts your group, tracking status from Open to In Progress, Pending Review, and Verified. Create a linked DooTask repair task in one click and compare before-and-after stamped photos side by side.
+- **Overdue Alerts & Audit Exports**: Set daily, weekly, or monthly schedules with automatic overdue reminders, live badge counts for open issues and missed rounds, and dual-sheet Excel exports for audits.
 
 ## Ideal For
 
-- Facilities & Admin: fire safety checks, HVAC/power room rounds, and office inspections
-- Manufacturing & Labs: routine machine checks and preventive maintenance
-- Retail & Warehousing: store opening/closing checklists and safety audits
+- Facilities & Admin: monthly fire extinguisher checks, daily server/electrical room rounds, and safety walks
+- Factories & Labs: machine spot checks, gauge readings, and preventive maintenance logs
+- Retail & Warehouses: store opening/closing inspections and cold-chain temperature rounds
 
 ## Quick Start
 
-1. Add equipment or location points, link checklists, and batch-print QR labels.
-2. Inspectors scan labels on site to complete checklists and upload photos.
-3. Failed items automatically open repair tickets tracked through verified resolution.
+1. Open **Inspect** from the DooTask App Center and head to **Templates & Settings** to pick a built-in checklist (server room, fire safety, store round) or define your own items and numeric limits.
+2. In **Points**, add your equipment or locations, assign a template and cycle, then select them and click **Print A4 Labels** to stick codes on site.
+3. Field staff scan labels on site to submit checklists and stamped photos; failed checks appear in **Issues**, where you can create DooTask repair tasks and verify fixes with after-photos.
 
 <!-- github-only-start -->
 ---

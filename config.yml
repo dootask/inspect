@@ -2,8 +2,8 @@ name:
   en: Inspect
   zh: 二维码扫码巡检与维保
 description:
-  en: QR equipment and facility inspections with printable labels, mobile checklists, defect tickets, and logs.
-  zh: 设备场地扫码巡检维保，支持二维码打印、扫码打卡留照、异常报修与台账。
+  en: Tag equipment with QR labels. Staff scan on site for stamped photo checks and instant repair tickets.
+  zh: 给每台设备贴上二维码，手机扫码拍水印照打卡，发现异常当场报修派工单。
 author: kuaifan
 website: https://www.dootask.com/
 github: https://github.com/dootask/inspect
