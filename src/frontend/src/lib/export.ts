@@ -79,7 +79,7 @@ export async function buildInspectXlsxBase64(
       r.result === 'abnormal' ? '异常' : '正常',
       r.abnormalCount,
       r.inspectorName,
-      r.source === 'public_qr' ? '外部扫码' : 'DooTask 内检',
+      r.source === 'public_qr' ? '外部扫码' : '工作台内检',
       detail,
       r.photos.length,
       r.remark,

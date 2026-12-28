@@ -202,8 +202,8 @@ export function PrintLabelsPage() {
                     <div className="w-full space-y-1">
                       <div className="text-[10px] font-medium text-slate-600">
                         {pt.publicScanEnabled
-                          ? '微信 / 浏览器 / DooTask 扫码 3 秒打卡'
-                          : '请使用 DooTask 客户端扫码巡检'}
+                          ? '微信 / 浏览器 / 工作台扫码 3 秒打卡'
+                          : '请使用工作台客户端扫码巡检'}
                       </div>
                       {showVerifyCode && pt.verifyCode && (
                         <div className="inline-block rounded bg-amber-50 px-2 py-0.5 text-[10px] font-semibold text-amber-800">

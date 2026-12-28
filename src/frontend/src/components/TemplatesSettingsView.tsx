@@ -81,7 +81,7 @@ export function TemplatesSettingsView({
         defaultAlertDialogName: res.groups[0].name,
       })
     } else if (res.status === 'unsupported') {
-      await showToast('info', '请在 DooTask 客户端内选择告警群')
+      await showToast('info', '请在工作台应用内选择告警群')
     }
   }
 

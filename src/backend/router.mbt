@@ -511,7 +511,7 @@ pub async fn AppState::handle_request(
       }
       if !point.public_scan_enabled && opt_user is None {
         drain_body(body_reader)
-        raise @plugin_kit.Forbidden("该点位未开启免登录扫码，请在 DooTask 客户端内扫码打卡")
+        raise @plugin_kit.Forbidden("该点位未开启免登录扫码，请在工作台客户端内扫码打卡")
       }
 
       // GET /api/public/scan/:code
@@ -1342,7 +1342,7 @@ pub async fn AppState::handle_request(
       let body = @plugin_kit.read_body_json_object(body_reader, 64 * 1024)
       let project_id = json_int(body, "projectId", 0)
       if project_id <= 0 {
-        raise @plugin_kit.BadRequest("MISSING_PROJECT", "请选择目标 DooTask 项目")
+        raise @plugin_kit.BadRequest("MISSING_PROJECT", "请选择目标项目")
       }
       let owners : Array[Int32] = if ticket.assignee_id > 0 {
         [ticket.assignee_id]
@@ -1579,7 +1579,7 @@ pub async fn AppState::handle_request(
         if sent {
           "测试通知已发送"
         } else {
-          "未能发送消息（请确认在 DooTask 内打开并已配置告警群或机器人权限）"
+          "未能发送消息（请确认在工作台内打开并已配置告警群或机器人权限）"
         },
       )
       @plugin_kit.send_json(conn, 200, Json::object(res))

@@ -158,7 +158,7 @@ export function TicketDetailDrawer({
         }
       }
     } else {
-      await showToast('info', '请在 DooTask 客户端内使用一键创建维修任务')
+      await showToast('info', '请在工作台应用内使用一键创建维修任务')
     }
   }
 

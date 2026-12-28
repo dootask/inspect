@@ -174,8 +174,8 @@ export function QrStickerModal({
             </div>
             <div className="text-[11px] text-[#646a73]">
               {frozen.publicScanEnabled
-                ? '微信 / 手机浏览器 / DooTask 扫码打卡'
-                : '仅限 DooTask 客户端扫码打卡'}
+                ? '微信 / 手机浏览器 / 工作台扫码打卡'
+                : '仅限工作台客户端扫码打卡'}
             </div>
             {frozen.verifyCode && (
               <div className="mt-1.5 rounded-md bg-amber-50 px-2.5 py-0.5 text-[11px] font-semibold text-amber-800">

@@ -565,7 +565,7 @@ pub async fn AppState::create_maintenance_task(
     e =>
       raise @plugin_kit.BadRequest(
         "CREATE_TASK_FAILED",
-        "创建 DooTask 维修任务失败：\{@debug.to_string(e)}",
+        "创建维修任务失败：\{@debug.to_string(e)}",
       )
   }
 }

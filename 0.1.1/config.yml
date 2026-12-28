@@ -1,7 +1,7 @@
 require_version:
   version: ">= 1.11.0"
   reason:
-    en: "Requires DooTask 1.11.0+ app window and app token support"
+    en: "Requires host platform 1.11.0+ app window and app token support"
     zh: "需要主程序 1.11.0+ 应用窗口和应用令牌支持"
 
 permissions:
@@ -28,19 +28,19 @@ fields:
       en: Select users who can manage points, templates, tickets and alert settings
       zh: 选择可管理点位、检查表模板、异常工单与告警策略的成员
     description:
-      en: Leave empty to let DooTask system administrators act as inspection admins. Restart the app after changing.
-      zh: 留空时默认由 DooTask 系统管理员担任巡检管理员；修改后需重启应用生效
+      en: Leave empty to let workspace system administrators act as inspection admins. Restart the app after changing.
+      zh: 留空时默认由系统管理员担任巡检管理员；修改后需重启应用生效
     type: user_select
   - name: INSPECT_ALERT_DIALOG_ID
     label:
       en: Default Alert Group Dialog ID
       zh: 默认异常告警群 ID
     placeholder:
-      en: Optional DooTask group dialog ID (can also be picked in Settings)
-      zh: 可选，填写 DooTask 群组会话 ID（亦可在应用设置页直接选群）
+      en: Optional group dialog ID (can also be picked in Settings)
+      zh: 可选，填写群聊会话 ID（亦可在应用设置页直接选群）
     description:
-      en: Default DooTask group dialog ID that receives abnormal inspection alerts and periodic missed-inspection warnings.
-      zh: 异常巡检告警与定时漏检预警默认推送的 DooTask 群组会话 ID（留空可在应用内选群配置）
+      en: Default group dialog ID that receives abnormal inspection alerts and periodic missed-inspection warnings.
+      zh: 异常巡检告警与定时漏检预警默认推送的群聊会话 ID（留空可在应用内选群配置）
     type: text
     default: ""
   - name: INSPECT_SKIP_SEED
